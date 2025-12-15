@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WeatherWave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ TEMP SWITCH (TOP LEFT) -->
+  <div class="temp-switch" id="tempSwitch">
+    <button class="temp-btn active" data-unit="c">°C</button>
+    <button class="temp-btn" data-unit="f">°F</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="brand" id="brand">
+      <h1 id="siteTitle" class="site-title" tabindex="0" data-i18n="title">WeatherWave</h1>
+      <div id="siteDesc" class="site-desc hidden" data-i18n="siteDescription">
+        <p>
+          WeatherWave — простий і елегантний сервіс для швидкого перегляду поточної погоди
+          в великих містах та в обраному вами місці.
+        </p>
+        <button id="closeDesc" class="btn small">⮝ <span data-i18n="hide">Hide</span></button>
+      </div>
+    </div>
+
+    <!-- ✅ LANGUAGE FLAGS -->
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-btn" data-lang="en">🇬🇧</button>
+      <button class="lang-btn" data-lang="uk">🇺🇦</button>
+      <button class="lang-btn" data-lang="pl">🇵🇱</button>
+      <button class="lang-btn" data-lang="de">🇩🇪</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="stage">
+    <section class="cards" id="cards">
+
+      <!-- SEARCH CARD -->
+      <article class="card card-search" id="searchCard">
+        <div class="search-inner">
+          <input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search city..." autocomplete="off" />
+          <ul id="suggestions" class="suggestions"></ul>
+        </div>
+      </article>
+
+      <!-- WEATHER CARDS -->
+      <article class="card weather-card" id="cityCard1"></article>
+      <article class="card weather-card" id="cityCard2"></article>
+      <article class="card weather-card" id="cityCard3"></article>
+      <article class="card weather-card" id="cityCard4"></article>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="developer">
+      <h3 data-i18n="aboutDeveloper">Про розробника</h3>
+      <p id="devText" data-i18n="devText"></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
