@@ -13,7 +13,7 @@ const translations = {
     wind: "Wind",
     forecast: "5-day forecast",
     aboutDeveloper: "About the Developer",
-    devText: "Hi! I'm the developer of this WeatherWave demo. I like clean interfaces and clear logic. Contact info will go here."
+    devText: "Hello! I'm the developer of this WeatherWave demo. I like clean interfaces and clear logic. Contact info will go here."
   },
   uk: {
     title: "WeatherWave",
