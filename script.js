@@ -6,7 +6,7 @@
 const translations = {
   en: {
     title: "WeatherWave",
-    siteDescription: "WeatherWave — a simple elegant service for quick current weather lookups in major cities and your chosen location. Click the site title to hide this description.",
+    siteDescription: "WeatherWave — a simple elegant service for quick current weather lookups in major cities and your chosen location.",
     hide: "Hide",
     searchPlaceholder: "Search city...",
     humidity: "Humidity",
@@ -17,7 +17,7 @@ const translations = {
   },
   uk: {
     title: "WeatherWave",
-    siteDescription: "WeatherWave — простий і елегантний сервіс для швидкого перегляду поточної погоди в великих містах та в обраному вами місці. Натисніть назву сайту, щоб закрити цей опис.",
+    siteDescription: "WeatherWave — простий і елегантний сервіс для швидкого перегляду поточної погоди в великих містах та в обраному вами місці.",
     hide: "Сховати",
     searchPlaceholder: "Пошук міста...",
     humidity: "Вологість",
@@ -28,7 +28,7 @@ const translations = {
   },
   pl: {
     title: "WeatherWave",
-    siteDescription: "WeatherWave — prosty i elegancki serwis do szybkiego przeglądu aktualnej pogody w dużych miastach oraz w wybranym przez Ciebie miejscu. Kliknij tytuł, aby ukryć opis.",
+    siteDescription: "WeatherWave — prosty i elegancki serwis do szybkiego przeglądu aktualnej pogody w dużych miastach oraz w wybranym przez Ciebie miejscu.",
     hide: "Ukryj",
     searchPlaceholder: "Szukaj miasta...",
     humidity: "Wilgotność",
@@ -39,7 +39,7 @@ const translations = {
   },
   de: {
     title: "WeatherWave",
-    siteDescription: "WeatherWave — ein einfacher, eleganter Dienst zur schnellen Anzeige der aktuellen Wetterlage in Großstädten und an Ihrem gewählten Ort. Klicken Sie auf den Seitentitel, um diese Beschreibung zu verbergen.",
+    siteDescription: "WeatherWave — ein einfacher, eleganter Dienst zur schnellen Anzeige der aktuellen Wetterlage in Großstädten und an Ihrem gewählten Ort.",
     hide: "Ausblenden",
     searchPlaceholder: "Stadt suchen...",
     humidity: "Luftfeuchtigkeit",
